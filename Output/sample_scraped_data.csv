@@ -1,1 +1,4 @@
-
+type,text,url,scraped_at
+title,Example Domain,https://example.com,2026-08-13T19:05:00
+h1,Example Domain,,2026-08-13T19:05:00
+link,More information,https://iana.org/domains/example,2026-08-13T19:05:00
