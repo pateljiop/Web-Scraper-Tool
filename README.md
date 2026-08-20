@@ -1,3 +1,10 @@
+<div align="center">
+  <img src="https://raw.githubusercontent.com/pateljiop/pateljiop/main/08_Banner_Cover.png" width="100%" alt="Hariom Builds — Code, Create, Automate" />
+  <p><strong>Hariom Builds</strong> · Code • Create • Automate</p>
+</div>
+
+---
+
 # 🕷️ Web Scraper & Data Utility Pipeline
 
 A beginner-friendly Python web scraping project that fetches a **public webpage**, extracts useful headings and links, cleans the information into structured records, and exports the results to **CSV and JSON**.
@@ -163,7 +170,7 @@ This project helped me practice:
 
 ## 👨‍💻 Developer
 
-**Hariom Patel**
+**Hariom**
 
 BCA Student | Python & Software Development
 
